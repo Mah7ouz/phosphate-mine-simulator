@@ -8,7 +8,9 @@ A single-file, in-browser 3D simulation of an open-pit phosphate mine, built for
 **Live demo:** https://phosphate-mine.surge.sh/
 **Author:** Mohamed Mahfouz (mining geologist), https://mah7ouz.github.io/mahfouz-geo/
 
-![night pit](docs/night-pit.png)
+![loading screen](docs/loading-screen.png)
+
+![mine overview](docs/mine-overview.png)
 
 ## What is in it
 - Pit with benches, ramps, and the stratigraphic column (virtual data) shown on tap.
